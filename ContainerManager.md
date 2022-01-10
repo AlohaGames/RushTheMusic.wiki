@@ -9,3 +9,5 @@ Exemple d'ajout d'une tuile au conteneur des tuiles :
 ```c#
 ContainerManager.Instance.AddToContainer(ContainerTypes.Tile, tile);
 ```
+
+⚠️ Si ça ne marche pas c'est que le game object possède sans doute déjà un autre parent ou quelque chose comme ça.
